@@ -1,0 +1,85 @@
+# Text-to-Image ツール設定ファイル
+# このファイルをコピーして config.toml として使用してください
+
+[font]
+# フォント指定方式 (以下から1つを選択)
+
+# 方式1: 単一フォントファミリー名で指定
+family = "ヒラギノ角ゴシック W3"
+
+# 方式2: 優先度リストで複数候補を指定 (上記をコメントアウトして使用)
+# families = [
+#     "Noto Sans CJK JP",
+#     "ヒラギノ角ゴシック W3",
+#     "Yu Gothic",
+#     "Meiryo",
+#     "IPAexGothic"
+# ]
+
+# 方式3: フォントファイルの直接パス指定 (上記をコメントアウトして使用)
+# path = "/System/Library/Fonts/ヒラギノ角ゴシック W3.ttc"
+
+# テキストの色 (16進数カラーコード)
+color = "#000000"
+
+# システムフォント自動検索を有効にする
+fallback_to_system = true
+
+[image]
+# 画像サイズ (ピクセル)
+width = 800
+height = 600
+
+# 背景色 (16進数カラーコード)
+background_color = "#FFFFFF"
+
+# 画像の余白 (ピクセル)
+margin = 20
+
+[text]
+# 行間の倍率 (1.0が標準、1.2で20%広く)
+line_spacing = 1.2
+
+# テキスト配置 (left, center, right)
+alignment = "center"
+
+# フォントサイズの範囲
+max_font_size = 200
+min_font_size = 10
+
+# フォントサイズ調整時の精度 (小さいほど精密だが処理時間増加)
+font_size_step = 1
+
+[output]
+# デフォルト出力ファイル名 (コマンドライン引数で上書き可能)
+default_filename = "output.png"
+
+# 画像品質 (PNG: 0-9, 0=最高圧縮, 9=最高品質)
+# JPEGの場合: 0-100, 100=最高品質
+quality = 9
+
+# 画像フォーマット (PNG, JPEG, BMP, TIFF)
+format = "PNG"
+
+# === カラーパレット例 ===
+# 以下の色を参考にしてcolor, background_colorを設定してください
+
+# モノクロ
+# color = "#000000"          # 黒
+# background_color = "#FFFFFF" # 白
+
+# ダークテーマ
+# color = "#FFFFFF"          # 白
+# background_color = "#1a1a1a" # ダークグレー
+
+# ブルー系
+# color = "#1e3a8a"          # ダークブルー
+# background_color = "#f0f9ff" # ライトブルー
+
+# グリーン系  
+# color = "#166534"          # ダークグリーン
+# background_color = "#f0fdf4" # ライトグリーン
+
+# レッド系
+# color = "#991b1b"          # ダークレッド  
+# background_color = "#fef2f2" # ライトレッド
